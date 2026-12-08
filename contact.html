@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="聯絡 CLIPBEAT Studio 遊戲直播精華剪輯個人工作室，填寫發案需求與初談預約表單並一鍵複製明細，透過 Discord、Email 或預約世新大學周邊文教區據點面談啟動合作。">
+  <title>聯絡方式與初談預約｜CLIPBEAT Studio 遊戲直播精華剪輯個人工作室</title>
+  <link rel="icon" type="image/png" href="img/studio-favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 全站共用頂部導覽列 -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="CLIPBEAT Studio 回到首頁">
+        <span class="brand-badge" aria-hidden="true">CB</span>
+        <span>CLIPBEAT</span>
+        <span class="brand-sub">剪輯室</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="開啟或關閉導覽選單"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主導覽選單">
+        <ul>
+          <li><a href="index.html">作品集展示</a></li>
+          <li><a href="services.html">服務項目</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">聯絡方式</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 聯絡方式與初談預約主要內容區 -->
+  <main class="site-main">
+    <!-- 頁面主視覺 Hero 區 -->
+    <section class="hero-section" aria-labelledby="contact-hero-heading">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              24 小時內回覆檔期・免費 15 分鐘風格初談
+            </div>
+            <h1 id="contact-hero-heading" class="hero-title">
+              三分鐘填寫需求，立即開啟你的<span class="hero-highlight">首支精華合作</span>
+            </h1>
+            <p class="hero-subtitle">
+              填寫下方發案與初談預約表單，即可一鍵複製結構化需求明細直接貼至 Discord 加速報價，或預約線上語音／台北世新大學周邊文教區工作室實體初談，快速對齊頻道風格與交件檔期。
+            </p>
+            <div class="hero-actions">
+              <a href="#booking-form" class="btn btn-primary">填寫初談預約表單</a>
+              <a href="#studio-map" class="btn btn-secondary">查看世新文教區據點地圖</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics" aria-label="工作室快速聯絡資訊">
+            <div class="metric-item">
+              <div class="metric-value">Discord：clipbeat.studio</div>
+              <div class="metric-label">實況主最速接案與檔案對接窗口（每日 13:00–22:00）</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">hello@clipbeat.studio</div>
+              <div class="metric-label">正式商業報價單、發票與雲端原檔傳輸信箱</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">台北市文山區木柵路一段</div>
+              <div class="metric-label">世新大學周邊文教區工作室（全面採預約制面談）</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 發案需求單與初談預約表單區 -->
+    <section id="booking-form" class="portfolio-section" aria-labelledby="booking-form-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Project Inquiry & Booking</span>
+            <h2 id="booking-form-heading" class="section-title">發案需求與初談預約表單</h2>
+            <p class="section-desc">填寫完成後可直接送出預約，或點擊「一鍵複製需求明細」貼到 Discord 與我們即時確認檔期。</p>
+          </div>
+        </div>
+
+        <div class="hero-card contact-layout">
+          <form class="brief-form" data-brief-form novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="creator-name">實況主名稱 / 頻道名稱 *</label>
+                <input
+                  type="text"
+                  id="creator-name"
+                  name="creatorName"
+                  class="form-control"
+                  placeholder="例如：阿凱 FPS 實況台"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-handle">聯絡方式（Discord ID 或 Email）*</label>
+                <input
+                  type="text"
+                  id="contact-handle"
+                  name="contactHandle"
+                  class="form-control"
+                  placeholder="例如：akai_fps 或 akai@example.com"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="channel-url">頻道連結（YouTube / Twitch）</label>
+                <input
+                  type="url"
+                  id="channel-url"
+                  name="channelUrl"
+                  class="form-control"
+                  placeholder="https://www.youtube.com/@yourchannel"
+                >
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="game-genre">主力遊戲類型 *</label>
+                <select id="game-genre" name="gameGenre" class="form-control" required>
+                  <option value="">請選擇主力遊戲</option>
+                  <option value="FPS - Valorant">FPS｜Valorant</option>
+                  <option value="FPS - Apex Legends">FPS｜Apex Legends</option>
+                  <option value="MOBA - League of Legends">MOBA｜League of Legends</option>
+                  <option value="其他 FPS / MOBA 競技遊戲">其他 FPS / MOBA 競技遊戲</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="service-plan">預計委託片長方案 *</label>
+                <select id="service-plan" name="servicePlan" class="form-control" required>
+                  <option value="標準 YouTube 直播精華（5～10 分鐘｜NT$ 450/分・試水溫首選）" selected>標準 YouTube 直播精華（5～10 分鐘｜NT$ 450/分・試水溫首選）</option>
+                  <option value="輕量高光精華（3～5 分鐘｜NT$ 500/分）">輕量高光精華（3～5 分鐘｜NT$ 500/分）</option>
+                  <option value="長篇綜藝與聯動精華（10～15 分鐘｜NT$ 420/分）">長篇綜藝與聯動精華（10～15 分鐘｜NT$ 420/分）</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="meeting-type">初談方式選擇 *</label>
+                <select id="meeting-type" name="meetingType" class="form-control" required>
+                  <option value="Discord 線上語音初談（15 分鐘）">Discord 線上語音初談（15 分鐘）</option>
+                  <option value="Discord / Email 純文字對接">Discord / Email 純文字對接</option>
+                  <option value="世新大學周邊文教區工作室實體面談">世新大學周邊文教區工作室實體面談</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="preferred-date">希望初談或預計開案日期</label>
+                <input
+                  type="date"
+                  id="preferred-date"
+                  name="preferredDate"
+                  class="form-control"
+                >
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="preferred-slot">偏好聯絡時段</label>
+                <select id="preferred-slot" name="preferredSlot" class="form-control">
+                  <option value="平日下午 13:00–17:00">平日下午 13:00–17:00</option>
+                  <option value="平日晚間 17:00–21:00">平日晚間 17:00–21:00</option>
+                  <option value="週六下午 14:00–18:00">週六下午 14:00–18:00</option>
+                  <option value="皆可配合，請 Discord 私訊約時間">皆可配合，請 Discord 私訊約時間</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend class="form-label">彈性加購項目（可複選）</legend>
+              <div class="checkbox-group">
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="addons" value="YouTube 封面縮圖（NT$ 600/張）">
+                  <span>YouTube 封面縮圖（+NT$ 600）</span>
+                </label>
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="addons" value="延伸 Shorts/Reels 短影音（NT$ 500/支）">
+                  <span>延伸 Shorts 短影音（+NT$ 500）</span>
+                </label>
+                <label class="checkbox-pill">
+                  <input type="checkbox" name="addons" value="48 小時急件優先排程（+30%）">
+                  <span>48 小時急件優先排程（+30%）</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label class="form-label" for="project-notes">直播 VOD 連結、風格參考與補充說明</label>
+              <textarea
+                id="project-notes"
+                name="projectNotes"
+                class="form-control form-textarea"
+                rows="5"
+                placeholder="可貼上本次想剪輯的 Twitch / YouTube VOD 連結、喜愛的剪輯風格參考影片，或指定必留高光時間碼..."
+              ></textarea>
+            </div>
+
+            <div class="hero-actions">
+              <button type="submit" class="btn btn-primary">送出初談預約申請</button>
+              <button type="button" class="btn btn-secondary" data-copy-brief>一鍵複製需求明細（貼至 Discord）</button>
+            </div>
+
+            <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- 右側快速對接須知 -->
+          <aside class="hero-metrics" aria-label="初談與發案須知">
+            <div class="metric-item">
+              <div class="metric-value">Step 01｜填單或複製明細</div>
+              <div class="metric-label">填寫遊戲類型與目標片長，點選一鍵複製即可直接私訊 Discord：clipbeat.studio。</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">Step 02｜確認檔期與風格</div>
+              <div class="metric-label">24 小時內回覆報價與預計交期；如需深度討論頻道定調，可免費安排 15 分鐘線上或面談初談。</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-value">Step 03｜試水溫安心開案</div>
+              <div class="metric-label">確認報價並提供 VOD 後支付 50% 定金啟動剪輯，內含 2 次免費時間碼修改，驗收滿意再付尾款。</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 世新大學周邊文教區 Google 地圖與據點資訊區 -->
+    <section id="studio-map" class="features-section" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Studio Location</span>
+            <h2 id="map-heading" class="section-title">工作室據點｜台北世新大學周邊文教區</h2>
+            <p class="section-desc">工作室位於台北市文山區世新大學周邊文教區，環境清幽、交通便利，歡迎雙北地區實況主或經紀窗口提前預約實體面談與素材面交。</p>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            class="map-frame"
+            title="CLIPBEAT Studio 台北市文山區世新大學周邊文教區 Google 地圖位置"
+            src="https://www.google.com/maps?q=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E5%B1%B1%E5%8D%80%E6%9C%A8%E6%9F%B5%E8%B7%AF%E4%B8%80%E6%AE%B5%E4%B8%96%E6%96%B0%E5%A4%A7%E5%AD%B8&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-number">01</span>
+            <h3 class="feature-title">文教區工作室地址</h3>
+            <p class="feature-text">台北市文山區木柵路一段（世新大學周邊文教區）。為確保剪輯專注度與客戶隱私，詳細門牌將於確認初談預約後透過 Discord 或 Email 提供。</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-number">02</span>
+            <h3 class="feature-title">大眾運輸與停車資訊</h3>
+            <p class="feature-text">鄰近捷運景美站與萬芳醫院站，轉乘公車至「世新大學」站步行約 3 分鐘即可抵達；周邊亦設有多處平面與文教區收費停車場，開車面交硬碟素材也方便。</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-number">03</span>
+            <h3 class="feature-title">營業時間與面談預約</h3>
+            <p class="feature-text">平日 13:00–21:00、週六 14:00–18:00（週日公休）。實體面談與線上 Discord 語音初談皆採預約制，建議提前 2 天透過上方表單預留時段。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 底部轉換漏斗輔助 CTA -->
+    <section class="cta-section" aria-labelledby="contact-cta-heading">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2 id="contact-cta-heading" class="cta-title">送出需求前，想再複習一次作品節奏或計價規則？</h2>
+            <p class="cta-desc">隨時回到作品集首頁瀏覽 FPS 與 MOBA 精華風格，或前往服務項目頁確認 30 秒進位與免費修改細節。</p>
+          </div>
+          <div class="cta-actions">
+            <a href="index.html#portfolio" class="btn btn-secondary">回看剪輯作品集</a>
+            <a href="services.html" class="btn btn-primary">確認透明計價方案</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站共用頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand-name">CLIPBEAT Studio｜遊戲直播精華剪輯個人工作室</p>
+        <p class="footer-copy">© 2026 CLIPBEAT Studio. All rights reserved.</p>
+      </div>
+
+      <ul class="footer-links" aria-label="頁尾快速導覽">
+        <li><a href="index.html">作品集展示</a></li>
+        <li><a href="services.html">服務項目</a></li>
+        <li><a href="contact.html">聯絡方式</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
